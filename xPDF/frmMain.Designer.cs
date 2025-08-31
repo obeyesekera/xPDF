@@ -31,6 +31,7 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmMain));
             btnCombine = new Button();
             pictureBox1 = new PictureBox();
+            btnSplit = new Button();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
@@ -54,17 +55,29 @@
             pictureBox1.TabIndex = 1;
             pictureBox1.TabStop = false;
             // 
+            // btnSplit
+            // 
+            btnSplit.Location = new Point(153, 12);
+            btnSplit.Name = "btnSplit";
+            btnSplit.Size = new Size(75, 23);
+            btnSplit.TabIndex = 2;
+            btnSplit.Text = "Split";
+            btnSplit.UseVisualStyleBackColor = true;
+            btnSplit.Click += btnSplit_Click;
+            // 
             // frmMain
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(240, 163);
+            Controls.Add(btnSplit);
             Controls.Add(btnCombine);
             Controls.Add(pictureBox1);
             FormBorderStyle = FormBorderStyle.FixedToolWindow;
             Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "frmMain";
             Text = "xPDF";
+            Load += frmMain_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
@@ -73,5 +86,6 @@
 
         private Button btnCombine;
         private PictureBox pictureBox1;
+        private Button btnSplit;
     }
 }
